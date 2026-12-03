@@ -40,3 +40,8 @@ Los conceptos de apoyo, fuera de las semanas, están en [conceptos previos](conc
 - **La IA se revisa antes de ejecutarse.** Si usas una sugerencia, di qué incorporaste y cómo comprobaste su efecto.
 - **No necesitas cuenta en la nube para avanzar.** Habrá una muestra local para quien no la tenga.
 - **Nunca compartas credenciales ni secretos.** Usa valores ficticios.
+
+## Entrega del proyecto final
+
+Las instrucciones para entregar el proyecto final están en [ENTREGA_PROYECTO.md](ENTREGA_PROYECTO.md).
+
