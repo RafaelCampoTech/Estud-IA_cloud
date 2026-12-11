@@ -2,7 +2,7 @@
 # Laboratorio · Métricas de servicios en Kubernetes con Prometheus y Grafana
 
 **Nivel:** Arquitectura en la nube · Capa 2 · Nivel intermedio · Sesión 8 (telemetría)
-**Duración estimada:** 60 minutos completos. En clase, el minitaller de 15 minutos usa las secciones 6 a 9 con el stack ya instalado por el profesor.
+**Duración estimada:** 20 minutos completos. 
 **Entorno:** un cluster de Kubernetes en el playground [labs.iximiuz.com (k8s-omni)](https://labs.iximiuz.com/playgrounds/k8s-omni) o un cluster local con Minikube.
 
 ---
